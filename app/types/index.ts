@@ -159,3 +159,20 @@ export interface ToastMessage {
   type: 'success' | 'error' | 'info'
   message: string
 }
+export interface ProductReview {
+  id: string;
+  productSlug: string;
+  author: string;
+  rating: number; // 1 - 5
+  title: string;
+  comment: string;
+  createdAt: string; // ISO veya YYYY-MM-DD
+  verifiedPurchase?: boolean;
+}
+
+export interface ReviewDraft {
+  author: string;
+  rating: number;
+  title: string;
+  comment: string;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "h1",
+    "eyebrow": "PROVENCE’TAN GELEN DOĞAL MİRAS",
+    "title": "Karite Yağı El Kremi Koleksiyonu",
+    "subtitle": "Kuru ve hassas eller için 24 saate kadar yoğun nem ve kadifemsi doku.",
+    "ctaText": "KOLEKSİYONU KEŞFET",
+    "ctaHref": "/category/el-bakimi",
+    "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+    "theme": "dark"
+  },
+  {
+    "id": "h2",
+    "eyebrow": "ALTIN ÇİÇEK GÜCÜ",
+    "title": "Immortelle Reset & Gençlik Bakımı",
+    "subtitle": "Yorgunluk belirtilerine karşı aydınlatıcı ve pürüzsüzleştirici serum.",
+    "ctaText": "İNCELE",
+    "ctaHref": "/category/yuz-bakimi",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+    "theme": "dark"
+  },
+  {
+    "id": "h3",
+    "eyebrow": "SÜRDÜRÜLEBİLİR LÜKS",
+    "title": "Badem Duş Yağı Eko Yedekleri",
+    "subtitle": "Suyla temas ettiğinde süt kıvamına dönüşen ikonik bakım.",
+    "ctaText": "EKO YEDEKLER",
+    "ctaHref": "/category/eko-yedek",
+    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+    "theme": "light"
+  }
+]

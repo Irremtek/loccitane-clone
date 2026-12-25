@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cp1",
+    "slug": "sezon-firsatlari",
+    "title": "Provence Sezon Fırsatları",
+    "subtitle": "Seçili serilerde %25’e varan avantajlar",
+    "discountText": "%25’e Varan İndirim",
+    "bannerImage": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+    "endsAt": "2026-12-31"
+  },
+  {
+    "id": "cp2",
+    "slug": "eko-yedek-haftasi",
+    "title": "Eko Yedek Haftası",
+    "subtitle": "Yeniden doldur, doğayı ve bütçeni koru",
+    "discountText": "Eko Avantaj",
+    "bannerImage": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+    "endsAt": "2026-12-31"
+  },
+  {
+    "id": "cp3",
+    "slug": "ikili-bakim",
+    "title": "İkili Bakım Rutini",
+    "subtitle": "El + Vücut ikililerinde özel fiyat",
+    "discountText": "Set Fiyatı",
+    "bannerImage": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+    "endsAt": "2026-12-31"
+  },
+  {
+    "id": "cp4",
+    "slug": "kesif-hediyesi",
+    "title": "Keşif Boyu Hediyeler",
+    "subtitle": "Belirli tutar üzeri seçili hediyeler",
+    "discountText": "Hediye",
+    "bannerImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+    "endsAt": "2026-12-31"
+  }
+]

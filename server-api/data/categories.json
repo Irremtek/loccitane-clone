@@ -1,0 +1,90 @@
+[
+  {
+    "id": "c1",
+    "slug": "el-bakimi",
+    "name": "El Bakımı",
+    "description": "Shea yağı ve badem özlü yoğun nemlendirici el kremleri.",
+    "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c2",
+    "slug": "yuz-bakimi",
+    "name": "Yüz Bakımı",
+    "description": "Immortelle ve Shea serileriyle aydınlatıcı ve onarıcı bakım.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c3",
+    "slug": "vucut-bakimi",
+    "name": "Vücut Bakımı",
+    "description": "Duş yağları, peelingler ve ipeksi vücut losyonları.",
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c4",
+    "slug": "sac-bakimi",
+    "name": "Saç Bakımı",
+    "description": "Aromakoloji esintili şampuan, krem ve saç maskeleri.",
+    "image": "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c5",
+    "slug": "parfum",
+    "name": "Parfüm",
+    "description": "Provence çiçekleri ve narenciye notalarıyla Eau de Toilette & Parfum.",
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c6",
+    "slug": "erkek-bakimi",
+    "name": "Erkek Bakımı",
+    "description": "Cade ve Cedrat serileriyle tıraş ve günlük bakım.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c7",
+    "slug": "hediye-setleri",
+    "name": "Hediye Setleri",
+    "description": "Özel kutulu keşif ve yılbaşı/özel gün setleri.",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c8",
+    "slug": "eko-yedek",
+    "name": "Eko Yedekler",
+    "description": "Daha az plastikle yeniden doldurulabilir bakım boyları.",
+    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c9",
+    "slug": "ev-kokulari",
+    "name": "Ev Kokuları",
+    "description": "Lavanta ve pamuk çiçeği aromalı oda spreyleri ve mumlar.",
+    "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c10",
+    "slug": "seyahat-boylari",
+    "name": "Seyahat Boyları",
+    "description": "Çantaya sığan mini bakım ve parfüm boyları.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  },
+  {
+    "id": "c11",
+    "slug": "banyo-keyfi",
+    "name": "Banyo Keyfi",
+    "description": "Köpük banyoları ve rahatlatıcı spa yağları.",
+    "image": "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+    "productCount": 10
+  }
+]

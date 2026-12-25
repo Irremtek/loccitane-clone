@@ -1,0 +1,4894 @@
+[
+  {
+    "id": "p-1",
+    "slug": "karite-shea-el-kremi-1",
+    "name": "Karite El Kremi #1",
+    "subtitle": "Burkina Faso & Provence esintili günlük el bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "el-bakimi",
+    "price": 495,
+    "rating": 4.2,
+    "reviewCount": 19,
+    "badge": "Çok Satan",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-1-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 495,
+        "sku": "LOC-1001A",
+        "stock": 24
+      },
+      {
+        "id": "v-1-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 817,
+        "sku": "LOC-1001B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-2",
+    "slug": "badem-amande-duş-yağı-2",
+    "name": "Badem Duş Yağı #2",
+    "subtitle": "Haute-Provence esintili günlük yüz bakımı ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "yuz-bakimi",
+    "price": 570,
+    "rating": 4.3,
+    "reviewCount": 26,
+    "badge": "Çok Satan",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-2-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 570,
+        "sku": "LOC-1002A",
+        "stock": 24
+      },
+      {
+        "id": "v-2-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 941,
+        "sku": "LOC-1002B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-3",
+    "slug": "immortelle-besleyici-serum-3",
+    "name": "Immortelle Besleyici Serum #3",
+    "subtitle": "Korsika esintili günlük vücut bakımı ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "vucut-bakimi",
+    "campaignSlug": "ikili-bakim",
+    "price": 645,
+    "compareAtPrice": 806,
+    "rating": 4.4,
+    "reviewCount": 33,
+    "badge": "Çok Satan",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "immortelle",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-3-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 645,
+        "compareAtPrice": 806,
+        "sku": "LOC-1003A",
+        "stock": 24
+      },
+      {
+        "id": "v-3-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1064,
+        "sku": "LOC-1003B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-4",
+    "slug": "lavande-gece-maskesi-4",
+    "name": "Lavande Gece Maskesi #4",
+    "subtitle": "Haute-Provence esintili günlük saç bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "sac-bakimi",
+    "price": 720,
+    "rating": 4.5,
+    "reviewCount": 40,
+    "badge": "Çok Satan",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-4-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 720,
+        "sku": "LOC-1004A",
+        "stock": 24
+      },
+      {
+        "id": "v-4-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1188,
+        "sku": "LOC-1004B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-5",
+    "slug": "verveine-eau-de-toilette-5",
+    "name": "Verveine Eau de Toilette #5",
+    "subtitle": "Provence esintili günlük parfüm ürünü",
+    "brand": "Verveine",
+    "categorySlug": "parfum",
+    "price": 795,
+    "rating": 4.6,
+    "reviewCount": 47,
+    "badge": "Çok Satan",
+    "isBestSeller": true,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-5-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 795,
+        "sku": "LOC-1005A",
+        "stock": 24
+      },
+      {
+        "id": "v-5-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1312,
+        "sku": "LOC-1005B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-6",
+    "slug": "rose-şampuan-6",
+    "name": "Rose Şampuan #6",
+    "subtitle": "Grasse esintili günlük erkek bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "erkek-bakimi",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 870,
+    "compareAtPrice": 1088,
+    "rating": 4.7,
+    "reviewCount": 54,
+    "badge": "Çok Satan",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "rose",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-6-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 870,
+        "compareAtPrice": 1088,
+        "sku": "LOC-1006A",
+        "stock": 24
+      },
+      {
+        "id": "v-6-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1436,
+        "sku": "LOC-1006B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-7",
+    "slug": "cade-vücut-losyonu-7",
+    "name": "Cade Vücut Losyonu #7",
+    "subtitle": "Güney Fransa esintili günlük hediye setleri ürünü",
+    "brand": "Cade",
+    "categorySlug": "hediye-setleri",
+    "price": 945,
+    "rating": 4.8,
+    "reviewCount": 61,
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-7-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 945,
+        "sku": "LOC-1007A",
+        "stock": 24
+      },
+      {
+        "id": "v-7-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1559,
+        "sku": "LOC-1007B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-8",
+    "slug": "neroli-orchidee-dudak-balmı-8",
+    "name": "Néroli Dudak Balmı #8",
+    "subtitle": "Akdeniz esintili günlük eko yedekler ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "eko-yedek",
+    "price": 1020,
+    "rating": 4.9,
+    "reviewCount": 68,
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-8-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1020,
+        "sku": "LOC-1008A",
+        "stock": 24
+      },
+      {
+        "id": "v-8-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1683,
+        "sku": "LOC-1008B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-9",
+    "slug": "karite-shea-oda-spreyi-9",
+    "name": "Karite Oda Spreyi #9",
+    "subtitle": "Burkina Faso & Provence esintili günlük ev kokuları ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "ev-kokulari",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 1095,
+    "compareAtPrice": 1369,
+    "rating": 4.1,
+    "reviewCount": 75,
+    "badge": "İndirim",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "karite-shea",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-9-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1095,
+        "compareAtPrice": 1369,
+        "sku": "LOC-1009A",
+        "stock": 24
+      },
+      {
+        "id": "v-9-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1807,
+        "sku": "LOC-1009B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-10",
+    "slug": "badem-amande-tıraş-jeli-10",
+    "name": "Badem Tıraş Jeli #10",
+    "subtitle": "Haute-Provence esintili günlük seyahat boyları ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "seyahat-boylari",
+    "price": 1170,
+    "rating": 4.2,
+    "reviewCount": 82,
+    "badge": "Yeni",
+    "isBestSeller": true,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-10-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1170,
+        "sku": "LOC-1010A",
+        "stock": 24
+      },
+      {
+        "id": "v-10-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1931,
+        "sku": "LOC-1010B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-11",
+    "slug": "immortelle-el-kremi-11",
+    "name": "Immortelle El Kremi #11",
+    "subtitle": "Korsika esintili günlük banyo keyfi ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "banyo-keyfi",
+    "price": 1245,
+    "rating": 4.3,
+    "reviewCount": 89,
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-11-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1245,
+        "sku": "LOC-1011A",
+        "stock": 24
+      },
+      {
+        "id": "v-11-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2054,
+        "sku": "LOC-1011B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-12",
+    "slug": "lavande-duş-yağı-12",
+    "name": "Lavande Duş Yağı #12",
+    "subtitle": "Haute-Provence esintili günlük el bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "el-bakimi",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 1320,
+    "compareAtPrice": 1650,
+    "rating": 4.4,
+    "reviewCount": 96,
+    "badge": "İndirim",
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "lavande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-12-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1320,
+        "compareAtPrice": 1650,
+        "sku": "LOC-1012A",
+        "stock": 24
+      },
+      {
+        "id": "v-12-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2178,
+        "sku": "LOC-1012B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-13",
+    "slug": "verveine-besleyici-serum-13",
+    "name": "Verveine Besleyici Serum #13",
+    "subtitle": "Provence esintili günlük yüz bakımı ürünü",
+    "brand": "Verveine",
+    "categorySlug": "yuz-bakimi",
+    "price": 1395,
+    "rating": 4.5,
+    "reviewCount": 103,
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-13-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1395,
+        "sku": "LOC-1013A",
+        "stock": 24
+      },
+      {
+        "id": "v-13-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2302,
+        "sku": "LOC-1013B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-14",
+    "slug": "rose-gece-maskesi-14",
+    "name": "Rose Gece Maskesi #14",
+    "subtitle": "Grasse esintili günlük vücut bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "vucut-bakimi",
+    "price": 1470,
+    "rating": 4.6,
+    "reviewCount": 110,
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-14-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1470,
+        "sku": "LOC-1014A",
+        "stock": 24
+      },
+      {
+        "id": "v-14-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2426,
+        "sku": "LOC-1014B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-15",
+    "slug": "cade-eau-de-toilette-15",
+    "name": "Cade Eau de Toilette #15",
+    "subtitle": "Güney Fransa esintili günlük saç bakımı ürünü",
+    "brand": "Cade",
+    "categorySlug": "sac-bakimi",
+    "campaignSlug": "ikili-bakim",
+    "price": 1545,
+    "compareAtPrice": 1931,
+    "rating": 4.7,
+    "reviewCount": 117,
+    "badge": "İndirim",
+    "isBestSeller": true,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "cade",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-15-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1545,
+        "compareAtPrice": 1931,
+        "sku": "LOC-1015A",
+        "stock": 24
+      },
+      {
+        "id": "v-15-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2549,
+        "sku": "LOC-1015B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-16",
+    "slug": "neroli-orchidee-şampuan-16",
+    "name": "Néroli Şampuan #16",
+    "subtitle": "Akdeniz esintili günlük parfüm ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "parfum",
+    "price": 1620,
+    "rating": 4.8,
+    "reviewCount": 124,
+    "isBestSeller": true,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-16-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1620,
+        "sku": "LOC-1016A",
+        "stock": 24
+      },
+      {
+        "id": "v-16-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2673,
+        "sku": "LOC-1016B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-17",
+    "slug": "karite-shea-vücut-losyonu-17",
+    "name": "Karite Vücut Losyonu #17",
+    "subtitle": "Burkina Faso & Provence esintili günlük erkek bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "erkek-bakimi",
+    "price": 1695,
+    "rating": 4.9,
+    "reviewCount": 131,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-17-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1695,
+        "sku": "LOC-1017A",
+        "stock": 24
+      },
+      {
+        "id": "v-17-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2797,
+        "sku": "LOC-1017B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-18",
+    "slug": "badem-amande-dudak-balmı-18",
+    "name": "Badem Dudak Balmı #18",
+    "subtitle": "Haute-Provence esintili günlük hediye setleri ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "hediye-setleri",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 1770,
+    "compareAtPrice": 2213,
+    "rating": 4.1,
+    "reviewCount": 138,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "badem-amande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-18-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1770,
+        "compareAtPrice": 2213,
+        "sku": "LOC-1018A",
+        "stock": 24
+      },
+      {
+        "id": "v-18-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2921,
+        "sku": "LOC-1018B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-19",
+    "slug": "immortelle-oda-spreyi-19",
+    "name": "Immortelle Oda Spreyi #19",
+    "subtitle": "Korsika esintili günlük eko yedekler ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "eko-yedek",
+    "price": 1845,
+    "rating": 4.2,
+    "reviewCount": 145,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-19-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1845,
+        "sku": "LOC-1019A",
+        "stock": 24
+      },
+      {
+        "id": "v-19-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3044,
+        "sku": "LOC-1019B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-20",
+    "slug": "lavande-tıraş-jeli-20",
+    "name": "Lavande Tıraş Jeli #20",
+    "subtitle": "Haute-Provence esintili günlük ev kokuları ürünü",
+    "brand": "Lavande",
+    "categorySlug": "ev-kokulari",
+    "price": 1920,
+    "rating": 4.3,
+    "reviewCount": 152,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-20-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1920,
+        "sku": "LOC-1020A",
+        "stock": 24
+      },
+      {
+        "id": "v-20-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3168,
+        "sku": "LOC-1020B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-21",
+    "slug": "verveine-el-kremi-21",
+    "name": "Verveine El Kremi #21",
+    "subtitle": "Provence esintili günlük seyahat boyları ürünü",
+    "brand": "Verveine",
+    "categorySlug": "seyahat-boylari",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 1995,
+    "compareAtPrice": 2494,
+    "rating": 4.4,
+    "reviewCount": 159,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "verveine",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-21-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1995,
+        "compareAtPrice": 2494,
+        "sku": "LOC-1021A",
+        "stock": 24
+      },
+      {
+        "id": "v-21-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3292,
+        "sku": "LOC-1021B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-22",
+    "slug": "rose-duş-yağı-22",
+    "name": "Rose Duş Yağı #22",
+    "subtitle": "Grasse esintili günlük banyo keyfi ürünü",
+    "brand": "Rose",
+    "categorySlug": "banyo-keyfi",
+    "price": 2070,
+    "rating": 4.5,
+    "reviewCount": 166,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-22-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2070,
+        "sku": "LOC-1022A",
+        "stock": 24
+      },
+      {
+        "id": "v-22-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3416,
+        "sku": "LOC-1022B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-23",
+    "slug": "cade-besleyici-serum-23",
+    "name": "Cade Besleyici Serum #23",
+    "subtitle": "Güney Fransa esintili günlük el bakımı ürünü",
+    "brand": "Cade",
+    "categorySlug": "el-bakimi",
+    "price": 2145,
+    "rating": 4.6,
+    "reviewCount": 173,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-23-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2145,
+        "sku": "LOC-1023A",
+        "stock": 24
+      },
+      {
+        "id": "v-23-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3539,
+        "sku": "LOC-1023B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-24",
+    "slug": "neroli-orchidee-gece-maskesi-24",
+    "name": "Néroli Gece Maskesi #24",
+    "subtitle": "Akdeniz esintili günlük yüz bakımı ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "yuz-bakimi",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 2220,
+    "compareAtPrice": 2775,
+    "rating": 4.7,
+    "reviewCount": 180,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "neroli-orchidee",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-24-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2220,
+        "compareAtPrice": 2775,
+        "sku": "LOC-1024A",
+        "stock": 24
+      },
+      {
+        "id": "v-24-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3663,
+        "sku": "LOC-1024B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-25",
+    "slug": "karite-shea-eau-de-toilette-25",
+    "name": "Karite Eau de Toilette #25",
+    "subtitle": "Burkina Faso & Provence esintili günlük vücut bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "vucut-bakimi",
+    "price": 2295,
+    "rating": 4.8,
+    "reviewCount": 187,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-25-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2295,
+        "sku": "LOC-1025A",
+        "stock": 24
+      },
+      {
+        "id": "v-25-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3787,
+        "sku": "LOC-1025B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-26",
+    "slug": "badem-amande-şampuan-26",
+    "name": "Badem Şampuan #26",
+    "subtitle": "Haute-Provence esintili günlük saç bakımı ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "sac-bakimi",
+    "price": 2370,
+    "rating": 4.9,
+    "reviewCount": 14,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-26-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2370,
+        "sku": "LOC-1026A",
+        "stock": 24
+      },
+      {
+        "id": "v-26-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3911,
+        "sku": "LOC-1026B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-27",
+    "slug": "immortelle-vücut-losyonu-27",
+    "name": "Immortelle Vücut Losyonu #27",
+    "subtitle": "Korsika esintili günlük parfüm ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "parfum",
+    "campaignSlug": "ikili-bakim",
+    "price": 2445,
+    "compareAtPrice": 3056,
+    "rating": 4.1,
+    "reviewCount": 21,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "immortelle",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-27-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2445,
+        "compareAtPrice": 3056,
+        "sku": "LOC-1027A",
+        "stock": 24
+      },
+      {
+        "id": "v-27-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4034,
+        "sku": "LOC-1027B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-28",
+    "slug": "lavande-dudak-balmı-28",
+    "name": "Lavande Dudak Balmı #28",
+    "subtitle": "Haute-Provence esintili günlük erkek bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "erkek-bakimi",
+    "price": 2520,
+    "rating": 4.2,
+    "reviewCount": 28,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-28-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2520,
+        "sku": "LOC-1028A",
+        "stock": 24
+      },
+      {
+        "id": "v-28-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4158,
+        "sku": "LOC-1028B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-29",
+    "slug": "verveine-oda-spreyi-29",
+    "name": "Verveine Oda Spreyi #29",
+    "subtitle": "Provence esintili günlük hediye setleri ürünü",
+    "brand": "Verveine",
+    "categorySlug": "hediye-setleri",
+    "price": 2595,
+    "rating": 4.3,
+    "reviewCount": 35,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-29-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2595,
+        "sku": "LOC-1029A",
+        "stock": 24
+      },
+      {
+        "id": "v-29-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4282,
+        "sku": "LOC-1029B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-30",
+    "slug": "rose-tıraş-jeli-30",
+    "name": "Rose Tıraş Jeli #30",
+    "subtitle": "Grasse esintili günlük eko yedekler ürünü",
+    "brand": "Rose",
+    "categorySlug": "eko-yedek",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 2670,
+    "compareAtPrice": 3338,
+    "rating": 4.4,
+    "reviewCount": 42,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "rose",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-30-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2670,
+        "compareAtPrice": 3338,
+        "sku": "LOC-1030A",
+        "stock": 24
+      },
+      {
+        "id": "v-30-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4406,
+        "sku": "LOC-1030B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-31",
+    "slug": "cade-el-kremi-31",
+    "name": "Cade El Kremi #31",
+    "subtitle": "Güney Fransa esintili günlük ev kokuları ürünü",
+    "brand": "Cade",
+    "categorySlug": "ev-kokulari",
+    "price": 2745,
+    "rating": 4.5,
+    "reviewCount": 49,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-31-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2745,
+        "sku": "LOC-1031A",
+        "stock": 24
+      },
+      {
+        "id": "v-31-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4529,
+        "sku": "LOC-1031B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-32",
+    "slug": "neroli-orchidee-duş-yağı-32",
+    "name": "Néroli Duş Yağı #32",
+    "subtitle": "Akdeniz esintili günlük seyahat boyları ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "seyahat-boylari",
+    "price": 2820,
+    "rating": 4.6,
+    "reviewCount": 56,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-32-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2820,
+        "sku": "LOC-1032A",
+        "stock": 24
+      },
+      {
+        "id": "v-32-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4653,
+        "sku": "LOC-1032B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-33",
+    "slug": "karite-shea-besleyici-serum-33",
+    "name": "Karite Besleyici Serum #33",
+    "subtitle": "Burkina Faso & Provence esintili günlük banyo keyfi ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "banyo-keyfi",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 2895,
+    "compareAtPrice": 3619,
+    "rating": 4.7,
+    "reviewCount": 63,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "karite-shea",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-33-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2895,
+        "compareAtPrice": 3619,
+        "sku": "LOC-1033A",
+        "stock": 24
+      },
+      {
+        "id": "v-33-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4777,
+        "sku": "LOC-1033B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-34",
+    "slug": "badem-amande-gece-maskesi-34",
+    "name": "Badem Gece Maskesi #34",
+    "subtitle": "Haute-Provence esintili günlük el bakımı ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "el-bakimi",
+    "price": 2970,
+    "rating": 4.8,
+    "reviewCount": 70,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-34-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2970,
+        "sku": "LOC-1034A",
+        "stock": 24
+      },
+      {
+        "id": "v-34-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4901,
+        "sku": "LOC-1034B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-35",
+    "slug": "immortelle-eau-de-toilette-35",
+    "name": "Immortelle Eau de Toilette #35",
+    "subtitle": "Korsika esintili günlük yüz bakımı ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "yuz-bakimi",
+    "price": 3045,
+    "rating": 4.9,
+    "reviewCount": 77,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-35-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3045,
+        "sku": "LOC-1035A",
+        "stock": 24
+      },
+      {
+        "id": "v-35-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5024,
+        "sku": "LOC-1035B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-36",
+    "slug": "lavande-şampuan-36",
+    "name": "Lavande Şampuan #36",
+    "subtitle": "Haute-Provence esintili günlük vücut bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "vucut-bakimi",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 3120,
+    "compareAtPrice": 3900,
+    "rating": 4.1,
+    "reviewCount": 84,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "lavande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-36-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3120,
+        "compareAtPrice": 3900,
+        "sku": "LOC-1036A",
+        "stock": 24
+      },
+      {
+        "id": "v-36-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5148,
+        "sku": "LOC-1036B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-37",
+    "slug": "verveine-vücut-losyonu-37",
+    "name": "Verveine Vücut Losyonu #37",
+    "subtitle": "Provence esintili günlük saç bakımı ürünü",
+    "brand": "Verveine",
+    "categorySlug": "sac-bakimi",
+    "price": 3195,
+    "rating": 4.2,
+    "reviewCount": 91,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-37-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3195,
+        "sku": "LOC-1037A",
+        "stock": 24
+      },
+      {
+        "id": "v-37-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5272,
+        "sku": "LOC-1037B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-38",
+    "slug": "rose-dudak-balmı-38",
+    "name": "Rose Dudak Balmı #38",
+    "subtitle": "Grasse esintili günlük parfüm ürünü",
+    "brand": "Rose",
+    "categorySlug": "parfum",
+    "price": 3270,
+    "rating": 4.3,
+    "reviewCount": 98,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-38-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3270,
+        "sku": "LOC-1038A",
+        "stock": 24
+      },
+      {
+        "id": "v-38-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5396,
+        "sku": "LOC-1038B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-39",
+    "slug": "cade-oda-spreyi-39",
+    "name": "Cade Oda Spreyi #39",
+    "subtitle": "Güney Fransa esintili günlük erkek bakımı ürünü",
+    "brand": "Cade",
+    "categorySlug": "erkek-bakimi",
+    "campaignSlug": "ikili-bakim",
+    "price": 3345,
+    "compareAtPrice": 4181,
+    "rating": 4.4,
+    "reviewCount": 105,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "cade",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-39-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3345,
+        "compareAtPrice": 4181,
+        "sku": "LOC-1039A",
+        "stock": 24
+      },
+      {
+        "id": "v-39-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5519,
+        "sku": "LOC-1039B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-40",
+    "slug": "neroli-orchidee-tıraş-jeli-40",
+    "name": "Néroli Tıraş Jeli #40",
+    "subtitle": "Akdeniz esintili günlük hediye setleri ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "hediye-setleri",
+    "price": 3420,
+    "rating": 4.5,
+    "reviewCount": 112,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-40-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3420,
+        "sku": "LOC-1040A",
+        "stock": 24
+      },
+      {
+        "id": "v-40-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5643,
+        "sku": "LOC-1040B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-41",
+    "slug": "karite-shea-el-kremi-41",
+    "name": "Karite El Kremi #41",
+    "subtitle": "Burkina Faso & Provence esintili günlük eko yedekler ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "eko-yedek",
+    "price": 3495,
+    "rating": 4.6,
+    "reviewCount": 119,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-41-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3495,
+        "sku": "LOC-1041A",
+        "stock": 24
+      },
+      {
+        "id": "v-41-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5767,
+        "sku": "LOC-1041B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-42",
+    "slug": "badem-amande-duş-yağı-42",
+    "name": "Badem Duş Yağı #42",
+    "subtitle": "Haute-Provence esintili günlük ev kokuları ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "ev-kokulari",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 3570,
+    "compareAtPrice": 4463,
+    "rating": 4.7,
+    "reviewCount": 126,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "badem-amande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-42-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3570,
+        "compareAtPrice": 4463,
+        "sku": "LOC-1042A",
+        "stock": 24
+      },
+      {
+        "id": "v-42-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5891,
+        "sku": "LOC-1042B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-43",
+    "slug": "immortelle-besleyici-serum-43",
+    "name": "Immortelle Besleyici Serum #43",
+    "subtitle": "Korsika esintili günlük seyahat boyları ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "seyahat-boylari",
+    "price": 3645,
+    "rating": 4.8,
+    "reviewCount": 133,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-43-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3645,
+        "sku": "LOC-1043A",
+        "stock": 24
+      },
+      {
+        "id": "v-43-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 6014,
+        "sku": "LOC-1043B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-44",
+    "slug": "lavande-gece-maskesi-44",
+    "name": "Lavande Gece Maskesi #44",
+    "subtitle": "Haute-Provence esintili günlük banyo keyfi ürünü",
+    "brand": "Lavande",
+    "categorySlug": "banyo-keyfi",
+    "price": 3720,
+    "rating": 4.9,
+    "reviewCount": 140,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-44-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3720,
+        "sku": "LOC-1044A",
+        "stock": 24
+      },
+      {
+        "id": "v-44-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 6138,
+        "sku": "LOC-1044B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-45",
+    "slug": "verveine-eau-de-toilette-45",
+    "name": "Verveine Eau de Toilette #45",
+    "subtitle": "Provence esintili günlük el bakımı ürünü",
+    "brand": "Verveine",
+    "categorySlug": "el-bakimi",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 3795,
+    "compareAtPrice": 4744,
+    "rating": 4.1,
+    "reviewCount": 147,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "verveine",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-45-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3795,
+        "compareAtPrice": 4744,
+        "sku": "LOC-1045A",
+        "stock": 24
+      },
+      {
+        "id": "v-45-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 6262,
+        "sku": "LOC-1045B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-46",
+    "slug": "rose-şampuan-46",
+    "name": "Rose Şampuan #46",
+    "subtitle": "Grasse esintili günlük yüz bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "yuz-bakimi",
+    "price": 470,
+    "rating": 4.2,
+    "reviewCount": 154,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-46-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 470,
+        "sku": "LOC-1046A",
+        "stock": 24
+      },
+      {
+        "id": "v-46-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 776,
+        "sku": "LOC-1046B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-47",
+    "slug": "cade-vücut-losyonu-47",
+    "name": "Cade Vücut Losyonu #47",
+    "subtitle": "Güney Fransa esintili günlük vücut bakımı ürünü",
+    "brand": "Cade",
+    "categorySlug": "vucut-bakimi",
+    "price": 545,
+    "rating": 4.3,
+    "reviewCount": 161,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-47-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 545,
+        "sku": "LOC-1047A",
+        "stock": 24
+      },
+      {
+        "id": "v-47-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 899,
+        "sku": "LOC-1047B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-48",
+    "slug": "neroli-orchidee-dudak-balmı-48",
+    "name": "Néroli Dudak Balmı #48",
+    "subtitle": "Akdeniz esintili günlük saç bakımı ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "sac-bakimi",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 620,
+    "compareAtPrice": 775,
+    "rating": 4.4,
+    "reviewCount": 168,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "neroli-orchidee",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-48-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 620,
+        "compareAtPrice": 775,
+        "sku": "LOC-1048A",
+        "stock": 24
+      },
+      {
+        "id": "v-48-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1023,
+        "sku": "LOC-1048B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-49",
+    "slug": "karite-shea-oda-spreyi-49",
+    "name": "Karite Oda Spreyi #49",
+    "subtitle": "Burkina Faso & Provence esintili günlük parfüm ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "parfum",
+    "price": 695,
+    "rating": 4.5,
+    "reviewCount": 175,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-49-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 695,
+        "sku": "LOC-1049A",
+        "stock": 24
+      },
+      {
+        "id": "v-49-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1147,
+        "sku": "LOC-1049B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-50",
+    "slug": "badem-amande-tıraş-jeli-50",
+    "name": "Badem Tıraş Jeli #50",
+    "subtitle": "Haute-Provence esintili günlük erkek bakımı ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "erkek-bakimi",
+    "price": 770,
+    "rating": 4.6,
+    "reviewCount": 182,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-50-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 770,
+        "sku": "LOC-1050A",
+        "stock": 24
+      },
+      {
+        "id": "v-50-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1271,
+        "sku": "LOC-1050B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-51",
+    "slug": "immortelle-el-kremi-51",
+    "name": "Immortelle El Kremi #51",
+    "subtitle": "Korsika esintili günlük hediye setleri ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "hediye-setleri",
+    "campaignSlug": "ikili-bakim",
+    "price": 845,
+    "compareAtPrice": 1056,
+    "rating": 4.7,
+    "reviewCount": 189,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "immortelle",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-51-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 845,
+        "compareAtPrice": 1056,
+        "sku": "LOC-1051A",
+        "stock": 24
+      },
+      {
+        "id": "v-51-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1394,
+        "sku": "LOC-1051B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-52",
+    "slug": "lavande-duş-yağı-52",
+    "name": "Lavande Duş Yağı #52",
+    "subtitle": "Haute-Provence esintili günlük eko yedekler ürünü",
+    "brand": "Lavande",
+    "categorySlug": "eko-yedek",
+    "price": 920,
+    "rating": 4.8,
+    "reviewCount": 16,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-52-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 920,
+        "sku": "LOC-1052A",
+        "stock": 24
+      },
+      {
+        "id": "v-52-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1518,
+        "sku": "LOC-1052B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-53",
+    "slug": "verveine-besleyici-serum-53",
+    "name": "Verveine Besleyici Serum #53",
+    "subtitle": "Provence esintili günlük ev kokuları ürünü",
+    "brand": "Verveine",
+    "categorySlug": "ev-kokulari",
+    "price": 995,
+    "rating": 4.9,
+    "reviewCount": 23,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-53-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 995,
+        "sku": "LOC-1053A",
+        "stock": 24
+      },
+      {
+        "id": "v-53-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1642,
+        "sku": "LOC-1053B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-54",
+    "slug": "rose-gece-maskesi-54",
+    "name": "Rose Gece Maskesi #54",
+    "subtitle": "Grasse esintili günlük seyahat boyları ürünü",
+    "brand": "Rose",
+    "categorySlug": "seyahat-boylari",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 1070,
+    "compareAtPrice": 1338,
+    "rating": 4.1,
+    "reviewCount": 30,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "rose",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-54-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1070,
+        "compareAtPrice": 1338,
+        "sku": "LOC-1054A",
+        "stock": 24
+      },
+      {
+        "id": "v-54-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1766,
+        "sku": "LOC-1054B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-55",
+    "slug": "cade-eau-de-toilette-55",
+    "name": "Cade Eau de Toilette #55",
+    "subtitle": "Güney Fransa esintili günlük banyo keyfi ürünü",
+    "brand": "Cade",
+    "categorySlug": "banyo-keyfi",
+    "price": 1145,
+    "rating": 4.2,
+    "reviewCount": 37,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-55-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1145,
+        "sku": "LOC-1055A",
+        "stock": 24
+      },
+      {
+        "id": "v-55-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1889,
+        "sku": "LOC-1055B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-56",
+    "slug": "neroli-orchidee-şampuan-56",
+    "name": "Néroli Şampuan #56",
+    "subtitle": "Akdeniz esintili günlük el bakımı ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "el-bakimi",
+    "price": 1220,
+    "rating": 4.3,
+    "reviewCount": 44,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-56-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1220,
+        "sku": "LOC-1056A",
+        "stock": 24
+      },
+      {
+        "id": "v-56-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2013,
+        "sku": "LOC-1056B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-57",
+    "slug": "karite-shea-vücut-losyonu-57",
+    "name": "Karite Vücut Losyonu #57",
+    "subtitle": "Burkina Faso & Provence esintili günlük yüz bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "yuz-bakimi",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 1295,
+    "compareAtPrice": 1619,
+    "rating": 4.4,
+    "reviewCount": 51,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "karite-shea",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-57-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1295,
+        "compareAtPrice": 1619,
+        "sku": "LOC-1057A",
+        "stock": 24
+      },
+      {
+        "id": "v-57-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2137,
+        "sku": "LOC-1057B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-58",
+    "slug": "badem-amande-dudak-balmı-58",
+    "name": "Badem Dudak Balmı #58",
+    "subtitle": "Haute-Provence esintili günlük vücut bakımı ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "vucut-bakimi",
+    "price": 1370,
+    "rating": 4.5,
+    "reviewCount": 58,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-58-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1370,
+        "sku": "LOC-1058A",
+        "stock": 24
+      },
+      {
+        "id": "v-58-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2261,
+        "sku": "LOC-1058B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-59",
+    "slug": "immortelle-oda-spreyi-59",
+    "name": "Immortelle Oda Spreyi #59",
+    "subtitle": "Korsika esintili günlük saç bakımı ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "sac-bakimi",
+    "price": 1445,
+    "rating": 4.6,
+    "reviewCount": 65,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-59-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1445,
+        "sku": "LOC-1059A",
+        "stock": 24
+      },
+      {
+        "id": "v-59-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2384,
+        "sku": "LOC-1059B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-60",
+    "slug": "lavande-tıraş-jeli-60",
+    "name": "Lavande Tıraş Jeli #60",
+    "subtitle": "Haute-Provence esintili günlük parfüm ürünü",
+    "brand": "Lavande",
+    "categorySlug": "parfum",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 1520,
+    "compareAtPrice": 1900,
+    "rating": 4.7,
+    "reviewCount": 72,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "lavande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-60-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1520,
+        "compareAtPrice": 1900,
+        "sku": "LOC-1060A",
+        "stock": 24
+      },
+      {
+        "id": "v-60-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2508,
+        "sku": "LOC-1060B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-61",
+    "slug": "verveine-el-kremi-61",
+    "name": "Verveine El Kremi #61",
+    "subtitle": "Provence esintili günlük erkek bakımı ürünü",
+    "brand": "Verveine",
+    "categorySlug": "erkek-bakimi",
+    "price": 1595,
+    "rating": 4.8,
+    "reviewCount": 79,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-61-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1595,
+        "sku": "LOC-1061A",
+        "stock": 24
+      },
+      {
+        "id": "v-61-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2632,
+        "sku": "LOC-1061B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-62",
+    "slug": "rose-duş-yağı-62",
+    "name": "Rose Duş Yağı #62",
+    "subtitle": "Grasse esintili günlük hediye setleri ürünü",
+    "brand": "Rose",
+    "categorySlug": "hediye-setleri",
+    "price": 1670,
+    "rating": 4.9,
+    "reviewCount": 86,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-62-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1670,
+        "sku": "LOC-1062A",
+        "stock": 24
+      },
+      {
+        "id": "v-62-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2756,
+        "sku": "LOC-1062B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-63",
+    "slug": "cade-besleyici-serum-63",
+    "name": "Cade Besleyici Serum #63",
+    "subtitle": "Güney Fransa esintili günlük eko yedekler ürünü",
+    "brand": "Cade",
+    "categorySlug": "eko-yedek",
+    "campaignSlug": "ikili-bakim",
+    "price": 1745,
+    "compareAtPrice": 2181,
+    "rating": 4.1,
+    "reviewCount": 93,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "cade",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-63-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1745,
+        "compareAtPrice": 2181,
+        "sku": "LOC-1063A",
+        "stock": 24
+      },
+      {
+        "id": "v-63-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2879,
+        "sku": "LOC-1063B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-64",
+    "slug": "neroli-orchidee-gece-maskesi-64",
+    "name": "Néroli Gece Maskesi #64",
+    "subtitle": "Akdeniz esintili günlük ev kokuları ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "ev-kokulari",
+    "price": 1820,
+    "rating": 4.2,
+    "reviewCount": 100,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-64-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1820,
+        "sku": "LOC-1064A",
+        "stock": 24
+      },
+      {
+        "id": "v-64-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3003,
+        "sku": "LOC-1064B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-65",
+    "slug": "karite-shea-eau-de-toilette-65",
+    "name": "Karite Eau de Toilette #65",
+    "subtitle": "Burkina Faso & Provence esintili günlük seyahat boyları ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "seyahat-boylari",
+    "price": 1895,
+    "rating": 4.3,
+    "reviewCount": 107,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-65-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1895,
+        "sku": "LOC-1065A",
+        "stock": 24
+      },
+      {
+        "id": "v-65-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3127,
+        "sku": "LOC-1065B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-66",
+    "slug": "badem-amande-şampuan-66",
+    "name": "Badem Şampuan #66",
+    "subtitle": "Haute-Provence esintili günlük banyo keyfi ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "banyo-keyfi",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 1970,
+    "compareAtPrice": 2463,
+    "rating": 4.4,
+    "reviewCount": 114,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "badem-amande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-66-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1970,
+        "compareAtPrice": 2463,
+        "sku": "LOC-1066A",
+        "stock": 24
+      },
+      {
+        "id": "v-66-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3251,
+        "sku": "LOC-1066B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-67",
+    "slug": "immortelle-vücut-losyonu-67",
+    "name": "Immortelle Vücut Losyonu #67",
+    "subtitle": "Korsika esintili günlük el bakımı ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "el-bakimi",
+    "price": 2045,
+    "rating": 4.5,
+    "reviewCount": 121,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-67-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2045,
+        "sku": "LOC-1067A",
+        "stock": 24
+      },
+      {
+        "id": "v-67-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3374,
+        "sku": "LOC-1067B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-68",
+    "slug": "lavande-dudak-balmı-68",
+    "name": "Lavande Dudak Balmı #68",
+    "subtitle": "Haute-Provence esintili günlük yüz bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "yuz-bakimi",
+    "price": 2120,
+    "rating": 4.6,
+    "reviewCount": 128,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-68-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2120,
+        "sku": "LOC-1068A",
+        "stock": 24
+      },
+      {
+        "id": "v-68-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3498,
+        "sku": "LOC-1068B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-69",
+    "slug": "verveine-oda-spreyi-69",
+    "name": "Verveine Oda Spreyi #69",
+    "subtitle": "Provence esintili günlük vücut bakımı ürünü",
+    "brand": "Verveine",
+    "categorySlug": "vucut-bakimi",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 2195,
+    "compareAtPrice": 2744,
+    "rating": 4.7,
+    "reviewCount": 135,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "verveine",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-69-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2195,
+        "compareAtPrice": 2744,
+        "sku": "LOC-1069A",
+        "stock": 24
+      },
+      {
+        "id": "v-69-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3622,
+        "sku": "LOC-1069B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-70",
+    "slug": "rose-tıraş-jeli-70",
+    "name": "Rose Tıraş Jeli #70",
+    "subtitle": "Grasse esintili günlük saç bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "sac-bakimi",
+    "price": 2270,
+    "rating": 4.8,
+    "reviewCount": 142,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-70-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2270,
+        "sku": "LOC-1070A",
+        "stock": 24
+      },
+      {
+        "id": "v-70-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3746,
+        "sku": "LOC-1070B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-71",
+    "slug": "cade-el-kremi-71",
+    "name": "Cade El Kremi #71",
+    "subtitle": "Güney Fransa esintili günlük parfüm ürünü",
+    "brand": "Cade",
+    "categorySlug": "parfum",
+    "price": 2345,
+    "rating": 4.9,
+    "reviewCount": 149,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-71-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2345,
+        "sku": "LOC-1071A",
+        "stock": 24
+      },
+      {
+        "id": "v-71-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3869,
+        "sku": "LOC-1071B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-72",
+    "slug": "neroli-orchidee-duş-yağı-72",
+    "name": "Néroli Duş Yağı #72",
+    "subtitle": "Akdeniz esintili günlük erkek bakımı ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "erkek-bakimi",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 2420,
+    "compareAtPrice": 3025,
+    "rating": 4.1,
+    "reviewCount": 156,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "neroli-orchidee",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-72-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2420,
+        "compareAtPrice": 3025,
+        "sku": "LOC-1072A",
+        "stock": 24
+      },
+      {
+        "id": "v-72-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3993,
+        "sku": "LOC-1072B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-73",
+    "slug": "karite-shea-besleyici-serum-73",
+    "name": "Karite Besleyici Serum #73",
+    "subtitle": "Burkina Faso & Provence esintili günlük hediye setleri ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "hediye-setleri",
+    "price": 2495,
+    "rating": 4.2,
+    "reviewCount": 163,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-73-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2495,
+        "sku": "LOC-1073A",
+        "stock": 24
+      },
+      {
+        "id": "v-73-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4117,
+        "sku": "LOC-1073B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-74",
+    "slug": "badem-amande-gece-maskesi-74",
+    "name": "Badem Gece Maskesi #74",
+    "subtitle": "Haute-Provence esintili günlük eko yedekler ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "eko-yedek",
+    "price": 2570,
+    "rating": 4.3,
+    "reviewCount": 170,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-74-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2570,
+        "sku": "LOC-1074A",
+        "stock": 24
+      },
+      {
+        "id": "v-74-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4241,
+        "sku": "LOC-1074B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-75",
+    "slug": "immortelle-eau-de-toilette-75",
+    "name": "Immortelle Eau de Toilette #75",
+    "subtitle": "Korsika esintili günlük ev kokuları ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "ev-kokulari",
+    "campaignSlug": "ikili-bakim",
+    "price": 2645,
+    "compareAtPrice": 3306,
+    "rating": 4.4,
+    "reviewCount": 177,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "immortelle",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-75-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2645,
+        "compareAtPrice": 3306,
+        "sku": "LOC-1075A",
+        "stock": 24
+      },
+      {
+        "id": "v-75-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4364,
+        "sku": "LOC-1075B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-76",
+    "slug": "lavande-şampuan-76",
+    "name": "Lavande Şampuan #76",
+    "subtitle": "Haute-Provence esintili günlük seyahat boyları ürünü",
+    "brand": "Lavande",
+    "categorySlug": "seyahat-boylari",
+    "price": 2720,
+    "rating": 4.5,
+    "reviewCount": 184,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-76-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2720,
+        "sku": "LOC-1076A",
+        "stock": 24
+      },
+      {
+        "id": "v-76-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4488,
+        "sku": "LOC-1076B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-77",
+    "slug": "verveine-vücut-losyonu-77",
+    "name": "Verveine Vücut Losyonu #77",
+    "subtitle": "Provence esintili günlük banyo keyfi ürünü",
+    "brand": "Verveine",
+    "categorySlug": "banyo-keyfi",
+    "price": 2795,
+    "rating": 4.6,
+    "reviewCount": 191,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-77-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2795,
+        "sku": "LOC-1077A",
+        "stock": 24
+      },
+      {
+        "id": "v-77-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4612,
+        "sku": "LOC-1077B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-78",
+    "slug": "rose-dudak-balmı-78",
+    "name": "Rose Dudak Balmı #78",
+    "subtitle": "Grasse esintili günlük el bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "el-bakimi",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 2870,
+    "compareAtPrice": 3588,
+    "rating": 4.7,
+    "reviewCount": 18,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "rose",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-78-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2870,
+        "compareAtPrice": 3588,
+        "sku": "LOC-1078A",
+        "stock": 24
+      },
+      {
+        "id": "v-78-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4736,
+        "sku": "LOC-1078B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-79",
+    "slug": "cade-oda-spreyi-79",
+    "name": "Cade Oda Spreyi #79",
+    "subtitle": "Güney Fransa esintili günlük yüz bakımı ürünü",
+    "brand": "Cade",
+    "categorySlug": "yuz-bakimi",
+    "price": 2945,
+    "rating": 4.8,
+    "reviewCount": 25,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-79-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 2945,
+        "sku": "LOC-1079A",
+        "stock": 24
+      },
+      {
+        "id": "v-79-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4859,
+        "sku": "LOC-1079B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-80",
+    "slug": "neroli-orchidee-tıraş-jeli-80",
+    "name": "Néroli Tıraş Jeli #80",
+    "subtitle": "Akdeniz esintili günlük vücut bakımı ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "vucut-bakimi",
+    "price": 3020,
+    "rating": 4.9,
+    "reviewCount": 32,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-80-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3020,
+        "sku": "LOC-1080A",
+        "stock": 24
+      },
+      {
+        "id": "v-80-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 4983,
+        "sku": "LOC-1080B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-81",
+    "slug": "karite-shea-el-kremi-81",
+    "name": "Karite El Kremi #81",
+    "subtitle": "Burkina Faso & Provence esintili günlük saç bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "sac-bakimi",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 3095,
+    "compareAtPrice": 3869,
+    "rating": 4.1,
+    "reviewCount": 39,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "karite-shea",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-81-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3095,
+        "compareAtPrice": 3869,
+        "sku": "LOC-1081A",
+        "stock": 24
+      },
+      {
+        "id": "v-81-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5107,
+        "sku": "LOC-1081B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-82",
+    "slug": "badem-amande-duş-yağı-82",
+    "name": "Badem Duş Yağı #82",
+    "subtitle": "Haute-Provence esintili günlük parfüm ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "parfum",
+    "price": 3170,
+    "rating": 4.2,
+    "reviewCount": 46,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-82-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3170,
+        "sku": "LOC-1082A",
+        "stock": 24
+      },
+      {
+        "id": "v-82-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5231,
+        "sku": "LOC-1082B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-83",
+    "slug": "immortelle-besleyici-serum-83",
+    "name": "Immortelle Besleyici Serum #83",
+    "subtitle": "Korsika esintili günlük erkek bakımı ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "erkek-bakimi",
+    "price": 3245,
+    "rating": 4.3,
+    "reviewCount": 53,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-83-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3245,
+        "sku": "LOC-1083A",
+        "stock": 24
+      },
+      {
+        "id": "v-83-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5354,
+        "sku": "LOC-1083B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-84",
+    "slug": "lavande-gece-maskesi-84",
+    "name": "Lavande Gece Maskesi #84",
+    "subtitle": "Haute-Provence esintili günlük hediye setleri ürünü",
+    "brand": "Lavande",
+    "categorySlug": "hediye-setleri",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 3320,
+    "compareAtPrice": 4150,
+    "rating": 4.4,
+    "reviewCount": 60,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "lavande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-84-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3320,
+        "compareAtPrice": 4150,
+        "sku": "LOC-1084A",
+        "stock": 24
+      },
+      {
+        "id": "v-84-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5478,
+        "sku": "LOC-1084B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-85",
+    "slug": "verveine-eau-de-toilette-85",
+    "name": "Verveine Eau de Toilette #85",
+    "subtitle": "Provence esintili günlük eko yedekler ürünü",
+    "brand": "Verveine",
+    "categorySlug": "eko-yedek",
+    "price": 3395,
+    "rating": 4.5,
+    "reviewCount": 67,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-85-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3395,
+        "sku": "LOC-1085A",
+        "stock": 24
+      },
+      {
+        "id": "v-85-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5602,
+        "sku": "LOC-1085B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-86",
+    "slug": "rose-şampuan-86",
+    "name": "Rose Şampuan #86",
+    "subtitle": "Grasse esintili günlük ev kokuları ürünü",
+    "brand": "Rose",
+    "categorySlug": "ev-kokulari",
+    "price": 3470,
+    "rating": 4.6,
+    "reviewCount": 74,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-86-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3470,
+        "sku": "LOC-1086A",
+        "stock": 24
+      },
+      {
+        "id": "v-86-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5726,
+        "sku": "LOC-1086B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-87",
+    "slug": "cade-vücut-losyonu-87",
+    "name": "Cade Vücut Losyonu #87",
+    "subtitle": "Güney Fransa esintili günlük seyahat boyları ürünü",
+    "brand": "Cade",
+    "categorySlug": "seyahat-boylari",
+    "campaignSlug": "ikili-bakim",
+    "price": 3545,
+    "compareAtPrice": 4431,
+    "rating": 4.7,
+    "reviewCount": 81,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "cade",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-87-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3545,
+        "compareAtPrice": 4431,
+        "sku": "LOC-1087A",
+        "stock": 24
+      },
+      {
+        "id": "v-87-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5849,
+        "sku": "LOC-1087B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-88",
+    "slug": "neroli-orchidee-dudak-balmı-88",
+    "name": "Néroli Dudak Balmı #88",
+    "subtitle": "Akdeniz esintili günlük banyo keyfi ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "banyo-keyfi",
+    "price": 3620,
+    "rating": 4.8,
+    "reviewCount": 88,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-88-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3620,
+        "sku": "LOC-1088A",
+        "stock": 24
+      },
+      {
+        "id": "v-88-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 5973,
+        "sku": "LOC-1088B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-89",
+    "slug": "karite-shea-oda-spreyi-89",
+    "name": "Karite Oda Spreyi #89",
+    "subtitle": "Burkina Faso & Provence esintili günlük el bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "el-bakimi",
+    "price": 3695,
+    "rating": 4.9,
+    "reviewCount": 95,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-89-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3695,
+        "sku": "LOC-1089A",
+        "stock": 24
+      },
+      {
+        "id": "v-89-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 6097,
+        "sku": "LOC-1089B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-90",
+    "slug": "badem-amande-tıraş-jeli-90",
+    "name": "Badem Tıraş Jeli #90",
+    "subtitle": "Haute-Provence esintili günlük yüz bakımı ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "yuz-bakimi",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 3770,
+    "compareAtPrice": 4713,
+    "rating": 4.1,
+    "reviewCount": 102,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "badem-amande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-90-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 3770,
+        "compareAtPrice": 4713,
+        "sku": "LOC-1090A",
+        "stock": 24
+      },
+      {
+        "id": "v-90-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 6221,
+        "sku": "LOC-1090B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-91",
+    "slug": "immortelle-el-kremi-91",
+    "name": "Immortelle El Kremi #91",
+    "subtitle": "Korsika esintili günlük vücut bakımı ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "vucut-bakimi",
+    "price": 445,
+    "rating": 4.2,
+    "reviewCount": 109,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-91-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 445,
+        "sku": "LOC-1091A",
+        "stock": 24
+      },
+      {
+        "id": "v-91-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 734,
+        "sku": "LOC-1091B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-92",
+    "slug": "lavande-duş-yağı-92",
+    "name": "Lavande Duş Yağı #92",
+    "subtitle": "Haute-Provence esintili günlük saç bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "sac-bakimi",
+    "price": 520,
+    "rating": 4.3,
+    "reviewCount": 116,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-92-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 520,
+        "sku": "LOC-1092A",
+        "stock": 24
+      },
+      {
+        "id": "v-92-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 858,
+        "sku": "LOC-1092B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-93",
+    "slug": "verveine-besleyici-serum-93",
+    "name": "Verveine Besleyici Serum #93",
+    "subtitle": "Provence esintili günlük parfüm ürünü",
+    "brand": "Verveine",
+    "categorySlug": "parfum",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 595,
+    "compareAtPrice": 744,
+    "rating": 4.4,
+    "reviewCount": 123,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "verveine",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-93-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 595,
+        "compareAtPrice": 744,
+        "sku": "LOC-1093A",
+        "stock": 24
+      },
+      {
+        "id": "v-93-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 982,
+        "sku": "LOC-1093B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-94",
+    "slug": "rose-gece-maskesi-94",
+    "name": "Rose Gece Maskesi #94",
+    "subtitle": "Grasse esintili günlük erkek bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "erkek-bakimi",
+    "price": 670,
+    "rating": 4.5,
+    "reviewCount": 130,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-94-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 670,
+        "sku": "LOC-1094A",
+        "stock": 24
+      },
+      {
+        "id": "v-94-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1106,
+        "sku": "LOC-1094B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-95",
+    "slug": "cade-eau-de-toilette-95",
+    "name": "Cade Eau de Toilette #95",
+    "subtitle": "Güney Fransa esintili günlük hediye setleri ürünü",
+    "brand": "Cade",
+    "categorySlug": "hediye-setleri",
+    "price": 745,
+    "rating": 4.6,
+    "reviewCount": 137,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-95-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 745,
+        "sku": "LOC-1095A",
+        "stock": 24
+      },
+      {
+        "id": "v-95-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1229,
+        "sku": "LOC-1095B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-96",
+    "slug": "neroli-orchidee-şampuan-96",
+    "name": "Néroli Şampuan #96",
+    "subtitle": "Akdeniz esintili günlük eko yedekler ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "eko-yedek",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 820,
+    "compareAtPrice": 1025,
+    "rating": 4.7,
+    "reviewCount": 144,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "neroli-orchidee",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-96-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 820,
+        "compareAtPrice": 1025,
+        "sku": "LOC-1096A",
+        "stock": 24
+      },
+      {
+        "id": "v-96-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1353,
+        "sku": "LOC-1096B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-97",
+    "slug": "karite-shea-vücut-losyonu-97",
+    "name": "Karite Vücut Losyonu #97",
+    "subtitle": "Burkina Faso & Provence esintili günlük ev kokuları ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "ev-kokulari",
+    "price": 895,
+    "rating": 4.8,
+    "reviewCount": 151,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "karite-shea",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-97-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 895,
+        "sku": "LOC-1097A",
+        "stock": 24
+      },
+      {
+        "id": "v-97-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1477,
+        "sku": "LOC-1097B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-98",
+    "slug": "badem-amande-dudak-balmı-98",
+    "name": "Badem Dudak Balmı #98",
+    "subtitle": "Haute-Provence esintili günlük seyahat boyları ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "seyahat-boylari",
+    "price": 970,
+    "rating": 4.9,
+    "reviewCount": 158,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-98-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 970,
+        "sku": "LOC-1098A",
+        "stock": 24
+      },
+      {
+        "id": "v-98-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1601,
+        "sku": "LOC-1098B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-99",
+    "slug": "immortelle-oda-spreyi-99",
+    "name": "Immortelle Oda Spreyi #99",
+    "subtitle": "Korsika esintili günlük banyo keyfi ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "banyo-keyfi",
+    "campaignSlug": "ikili-bakim",
+    "price": 1045,
+    "compareAtPrice": 1306,
+    "rating": 4.1,
+    "reviewCount": 165,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "immortelle",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-99-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1045,
+        "compareAtPrice": 1306,
+        "sku": "LOC-1099A",
+        "stock": 24
+      },
+      {
+        "id": "v-99-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1724,
+        "sku": "LOC-1099B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-100",
+    "slug": "lavande-tıraş-jeli-100",
+    "name": "Lavande Tıraş Jeli #100",
+    "subtitle": "Haute-Provence esintili günlük el bakımı ürünü",
+    "brand": "Lavande",
+    "categorySlug": "el-bakimi",
+    "price": 1120,
+    "rating": 4.2,
+    "reviewCount": 172,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "el-bakimi",
+      "lavande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-100-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1120,
+        "sku": "LOC-1100A",
+        "stock": 24
+      },
+      {
+        "id": "v-100-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1848,
+        "sku": "LOC-1100B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-101",
+    "slug": "verveine-el-kremi-101",
+    "name": "Verveine El Kremi #101",
+    "subtitle": "Provence esintili günlük yüz bakımı ürünü",
+    "brand": "Verveine",
+    "categorySlug": "yuz-bakimi",
+    "price": 1195,
+    "rating": 4.3,
+    "reviewCount": 179,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu el kremi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "yuz-bakimi",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-101-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1195,
+        "sku": "LOC-1101A",
+        "stock": 24
+      },
+      {
+        "id": "v-101-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 1972,
+        "sku": "LOC-1101B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-102",
+    "slug": "rose-duş-yağı-102",
+    "name": "Rose Duş Yağı #102",
+    "subtitle": "Grasse esintili günlük vücut bakımı ürünü",
+    "brand": "Rose",
+    "categorySlug": "vucut-bakimi",
+    "campaignSlug": "eko-yedek-haftasi",
+    "price": 1270,
+    "compareAtPrice": 1588,
+    "rating": 4.4,
+    "reviewCount": 186,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu duş yağı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "vucut-bakimi",
+      "rose",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-102-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1270,
+        "compareAtPrice": 1588,
+        "sku": "LOC-1102A",
+        "stock": 24
+      },
+      {
+        "id": "v-102-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2096,
+        "sku": "LOC-1102B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-103",
+    "slug": "cade-besleyici-serum-103",
+    "name": "Cade Besleyici Serum #103",
+    "subtitle": "Güney Fransa esintili günlük saç bakımı ürünü",
+    "brand": "Cade",
+    "categorySlug": "sac-bakimi",
+    "price": 1345,
+    "rating": 4.5,
+    "reviewCount": 13,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cade serisine ait bu besleyici serum, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "sac-bakimi",
+      "cade",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-103-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1345,
+        "sku": "LOC-1103A",
+        "stock": 24
+      },
+      {
+        "id": "v-103-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2219,
+        "sku": "LOC-1103B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-104",
+    "slug": "neroli-orchidee-gece-maskesi-104",
+    "name": "Néroli Gece Maskesi #104",
+    "subtitle": "Akdeniz esintili günlük parfüm ürünü",
+    "brand": "Néroli & Orchidée",
+    "categorySlug": "parfum",
+    "price": 1420,
+    "rating": 4.6,
+    "reviewCount": 20,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Néroli & Orchidée serisine ait bu gece maskesi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "parfum",
+      "neroli-orchidee",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-104-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1420,
+        "sku": "LOC-1104A",
+        "stock": 24
+      },
+      {
+        "id": "v-104-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2343,
+        "sku": "LOC-1104B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-105",
+    "slug": "karite-shea-eau-de-toilette-105",
+    "name": "Karite Eau de Toilette #105",
+    "subtitle": "Burkina Faso & Provence esintili günlük erkek bakımı ürünü",
+    "brand": "Karite (Shea)",
+    "categorySlug": "erkek-bakimi",
+    "campaignSlug": "sezon-firsatlari",
+    "price": 1495,
+    "compareAtPrice": 1869,
+    "rating": 4.7,
+    "reviewCount": 27,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Karite (Shea) serisine ait bu eau de toilette, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "erkek-bakimi",
+      "karite-shea",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-105-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1495,
+        "compareAtPrice": 1869,
+        "sku": "LOC-1105A",
+        "stock": 24
+      },
+      {
+        "id": "v-105-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2467,
+        "sku": "LOC-1105B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-106",
+    "slug": "badem-amande-şampuan-106",
+    "name": "Badem Şampuan #106",
+    "subtitle": "Haute-Provence esintili günlük hediye setleri ürünü",
+    "brand": "Badem (Amande)",
+    "categorySlug": "hediye-setleri",
+    "price": 1570,
+    "rating": 4.8,
+    "reviewCount": 34,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Badem (Amande) serisine ait bu şampuan, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "hediye-setleri",
+      "badem-amande",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-106-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1570,
+        "sku": "LOC-1106A",
+        "stock": 24
+      },
+      {
+        "id": "v-106-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2591,
+        "sku": "LOC-1106B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-107",
+    "slug": "immortelle-vücut-losyonu-107",
+    "name": "Immortelle Vücut Losyonu #107",
+    "subtitle": "Korsika esintili günlük eko yedekler ürünü",
+    "brand": "Immortelle",
+    "categorySlug": "eko-yedek",
+    "price": 1645,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Immortelle serisine ait bu vücut losyonu, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "eko-yedek",
+      "immortelle",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-107-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1645,
+        "sku": "LOC-1107A",
+        "stock": 24
+      },
+      {
+        "id": "v-107-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2714,
+        "sku": "LOC-1107B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-108",
+    "slug": "lavande-dudak-balmı-108",
+    "name": "Lavande Dudak Balmı #108",
+    "subtitle": "Haute-Provence esintili günlük ev kokuları ürünü",
+    "brand": "Lavande",
+    "categorySlug": "ev-kokulari",
+    "campaignSlug": "kesif-hediyesi",
+    "price": 1720,
+    "compareAtPrice": 2150,
+    "rating": 4.1,
+    "reviewCount": 48,
+    "badge": "İndirim",
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lavande serisine ait bu dudak balmı, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "ev-kokulari",
+      "lavande",
+      "indirim"
+    ],
+    "variants": [
+      {
+        "id": "v-108-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1720,
+        "compareAtPrice": 2150,
+        "sku": "LOC-1108A",
+        "stock": 24
+      },
+      {
+        "id": "v-108-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2838,
+        "sku": "LOC-1108B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-109",
+    "slug": "verveine-oda-spreyi-109",
+    "name": "Verveine Oda Spreyi #109",
+    "subtitle": "Provence esintili günlük seyahat boyları ürünü",
+    "brand": "Verveine",
+    "categorySlug": "seyahat-boylari",
+    "price": 1795,
+    "rating": 4.2,
+    "reviewCount": 55,
+    "isBestSeller": false,
+    "isNew": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Verveine serisine ait bu oda spreyi, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "seyahat-boylari",
+      "verveine",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-109-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1795,
+        "sku": "LOC-1109A",
+        "stock": 24
+      },
+      {
+        "id": "v-109-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 2962,
+        "sku": "LOC-1109B",
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": "p-110",
+    "slug": "rose-tıraş-jeli-110",
+    "name": "Rose Tıraş Jeli #110",
+    "subtitle": "Grasse esintili günlük banyo keyfi ürünü",
+    "brand": "Rose",
+    "categorySlug": "banyo-keyfi",
+    "price": 1870,
+    "rating": 4.3,
+    "reviewCount": 62,
+    "badge": "Yeni",
+    "isBestSeller": false,
+    "isNew": true,
+    "images": [
+      "https://images.unsplash.com/photo-1571875257727-256c39da42cf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Rose serisine ait bu tıraş jeli, cildi kurutmadan nemlendirmeye ve doğal ışıltısını korumaya yardımcı olur.",
+    "ingredients": "Aqua, Butyrospermum Parkii Butter, Glycerin, Helianthus Annuus Seed Oil, Parfum.",
+    "usage": "Temiz ve kuru cilde dairesel hareketlerle masaj yaparak uygulayın.",
+    "tags": [
+      "banyo-keyfi",
+      "rose",
+      "klasik"
+    ],
+    "variants": [
+      {
+        "id": "v-110-1",
+        "label": "Standart Boy",
+        "volume": "75 ml",
+        "price": 1870,
+        "sku": "LOC-1110A",
+        "stock": 24
+      },
+      {
+        "id": "v-110-2",
+        "label": "Büyük Boy",
+        "volume": "150 ml",
+        "price": 3086,
+        "sku": "LOC-1110B",
+        "stock": 12
+      }
+    ]
+  }
+]

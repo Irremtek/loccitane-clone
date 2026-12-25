@@ -1,0 +1,66 @@
+[
+  {
+    "id": "b1",
+    "slug": "karite-shea",
+    "name": "Karite (Shea)",
+    "origin": "Burkina Faso & Provence",
+    "tagline": "Yoğun besleyici doğal yağlar.",
+    "image": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b2",
+    "slug": "badem-amande",
+    "name": "Badem (Amande)",
+    "origin": "Haute-Provence",
+    "tagline": "Sıkılaştırıcı ve yumuşatıcı badem sütü.",
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b3",
+    "slug": "immortelle",
+    "name": "Immortelle",
+    "origin": "Korsika",
+    "tagline": "Yaşlanma karşıtı altın çiçek özü.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b4",
+    "slug": "lavande",
+    "name": "Lavande",
+    "origin": "Haute-Provence",
+    "tagline": "Sakinleştirici AOC lavanta.",
+    "image": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b5",
+    "slug": "verveine",
+    "name": "Verveine",
+    "origin": "Provence",
+    "tagline": "Ferahlatıcı mine çiçeği.",
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b6",
+    "slug": "rose",
+    "name": "Rose",
+    "origin": "Grasse",
+    "tagline": "Kadifemsi gül notaları.",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b7",
+    "slug": "cade",
+    "name": "Cade",
+    "origin": "Güney Fransa",
+    "tagline": "Erkeklere özel odunsu ardıç bakımı.",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": "b8",
+    "slug": "neroli-orchidee",
+    "name": "Néroli & Orchidée",
+    "origin": "Akdeniz",
+    "tagline": "Portakal çiçeği ve beyaz orkide.",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=900&q=80"
+  }
+]
